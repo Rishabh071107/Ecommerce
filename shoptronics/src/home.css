@@ -1,0 +1,86 @@
+
+.banner {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap; 
+  gap: 20px;
+}
+
+
+.deals-section {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 250px; 
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.deals-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+
+.deals-section h2 {
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+
+.deals-grid {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+
+.deals-grid img {
+  width: 48%;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+
+.discount {
+  background-color: #b12704;
+  color: white;
+  font-weight: bold;
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 3px;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+
+.deals-section h4 {
+  color: #b12704;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.product-name {
+  color: #111;
+  font-size: 13px;
+  font-weight: 500;
+}
