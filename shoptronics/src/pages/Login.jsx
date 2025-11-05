@@ -1,11 +1,13 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import UserStore from './store/UserStore';
+import UserStore from './Store';
+import '../Css/login.css';
 
 function Login() {
   const [name, setName] = useState('');
   const [password, setPassword] = useState('');
-  const { login } = UserStore();
+ 
+  const { login } = UserStore.getState();
   const navigate = useNavigate();
 
   const handleLogin = (e) => {
@@ -14,7 +16,7 @@ function Login() {
 
     if (success) {
       alert('Login successful!');
-      navigate('/'); 
+      navigate('/Shopping'); 
     } else {
       alert('Invalid username or password!');
     }
@@ -23,7 +25,7 @@ function Login() {
   return (
     <div className="auth-container">
       <h2>Login</h2>
-      <form onSubmit={handleLogin}>
+     
         <input
           type="text"
           placeholder="Username"
@@ -38,8 +40,8 @@ function Login() {
           onChange={(e) => setPassword(e.target.value)}
           required
         />
-        <button type="submit">Login</button>
-      </form>
+        <button onClick={handleLogin}  type="submit">Login</button>
+     
     </div>
   );
 }

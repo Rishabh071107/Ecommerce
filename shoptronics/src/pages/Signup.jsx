@@ -1,15 +1,17 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import UserStore from './store/UserStore';
+import UserStore from './Store';
+import '../Css/signup.css';
 
 function Signup() {
   const [name, setName] = useState('');
   const [pass, setPass] = useState('');
-  const { setUserData } = UserStore();
+  
+  const { setUserData } = UserStore.getState();
   const navigate = useNavigate();
 
   const handleSignup = (e) => {
-    e.preventDefault();
+  
 
   
     setUserData({ name, pass });
@@ -20,8 +22,9 @@ function Signup() {
 
   return (
     <div className="auth-container">
+      <h1 className='hed'>Shoptronics</h1>
       <h2>Signup</h2>
-      <form onSubmit={handleSignup}>
+ 
         <input
           type="text"
           placeholder="Username"
@@ -29,15 +32,13 @@ function Signup() {
           onChange={(e) => setName(e.target.value)}
           required
         />
-        <input
-          type="password"
-          placeholder="Password"
-          value={pass}
-          onChange={(e) => setPass(e.target.value)}
-          required
-        />
-        <button type="submit">Signup</button>
-      </form>
+        <input type="password" placeholder="Password" value={pass}  onChange={(e) => setPass(e.target.value)} required/>
+        <input type="Password" placeholder="Confirm password" value={pass}  onChange={(e) => setPass(e.target.value)} required/>
+        
+        
+        I agree to the Terms and Conditions<input type='checkbox'></input>
+        <button onClick={handleSignup} type="submit">Signup</button>
+     
     </div>
   );
 }

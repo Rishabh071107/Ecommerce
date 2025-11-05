@@ -1,0 +1,27 @@
+.auth-container {
+  margin-top: 180px;
+  width: 300px;
+  height: auto;
+ 
+  padding: 20px;
+  border-radius: 10px;
+  
+ 
+  gap: 10px;
+}
+
+.auth-container input {
+
+  border-radius: px; 
+}
+
+.auth-container button {
+  padding: 10px;
+  background-color: purple;
+  color:white;
+  border: none;
+  border-radius: 90px;
+}
+.hed{
+  text-align: center;
+}
